@@ -1,0 +1,51 @@
+{
+  "name": "deep-compare-hooks",
+  "version": "1.0.0",
+  "description": "Wrap React hooks to deep-compare dependency arrays and avoid unnecessary reruns",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "hooks",
+    "useEffect",
+    "useMemo",
+    "useCallback",
+    "deep-compare",
+    "dependencies"
+  ],
+  "author": "Joe Alfaro",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "dependencies": {
+    "dequal": "^2.0.3"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.2.0",
+    "@tsconfig/recommended": "^1.0.8",
+    "@types/react": "^19.0.10",
+    "jsdom": "^26.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

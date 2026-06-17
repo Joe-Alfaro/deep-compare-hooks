@@ -32,6 +32,14 @@
   ],
   "author": "Joe Alfaro",
   "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joe-Alfaro/deep-compare-hooks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Joe-Alfaro/deep-compare-hooks/issues"
+  },
+  "homepage": "https://github.com/Joe-Alfaro/deep-compare-hooks#readme",
   "peerDependencies": {
     "react": ">=18.0.0"
   },
